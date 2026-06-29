@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Observation">
+<meta name="theme-color" content="#0a4f4f">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAFGUlEQVR4nO3dvXHbQBRF4SXHkQtw7hlV4gbUglNX5NQtsAFV4hnlLkCpnYgakCYW+/927ztfbGsB8ehpBULQKUzi8/PzX+tjQJ23y+VkfQxmB0DA+iwCH7ogEfs1Ku7uixAx7vWMu9sHJmQc6RF28w9IyMjVMuxzqw8UAjGjTMtumnxlEDJaqZ3W1ROamNFSbU9VQRMzeqjpqmi8EzJGyd2CZE9oYsZIub1lBU3MsJDTXXLQxAxLqf01vQ4NWEsKmumMGaR0eBg0MWMmRz1GgyZmzCjWJXtoSNkNmumMme31+TBoYsYKHnXKlgNS/gua6YyV3PfKhIaUm6CZzljRtlsmNKQQNKR8BM12Ayu79suEhhSChpRTCGw3oIMJDSkEDSkEDSln9s9QwoSGFIKGFIKGFIKGFIKGlE/WB6Do5ek1+d9++/2145H4Q9CVcuJN/f9EXo6gC9RGnPPxiTsPQWfoHXJsTcJOQ9AJLELeOwbCjiPoiBlCvkfYcVy22zFjzFuzH58Vgn5glVhWOc6R2HJsrBgIW5BbTOh3K8a8tfrxt0LQQScGlfOo4T5otQjUzieX66BVX3zV80rhNmj1F139/Pa4DRqaXF62q729c+T0q1n/5enV3eU8dxO6xb3KoyJpsb63rYeroFveeN876pbre4raVdCpUmPpFbX1+itzE7SnKfWIl/N3EzR8cBG0l+l0xMPnwUXQ8EM+6JKplHOdt4ee66tPafmgSx298CN/89ti/VURdMReNKNisl5/RSfl50Pzwu9TvYbNhIYUgoYUgoYUgoYU2aD5gTBO9fMjGzR8ImhIIWhIIWhIIWhIIWhIIWhIIWhIIWhIcfnkpJGsn7zkjeyEnuF+X+snL8XMcAw9yAZtzfrJS14RdAc8+cgOQUMKQUOKdNB8S39M+fMiHTT8IegOrJ+85Jl80FbfXmd98pHydiME3ik81ONvnKz0N15WI/3kpK2SCGLTbERUrddXn84hONhylLJ+p896/VW5CTonAOt3+nqs7+ULwE3Q8MFV0F6m1D1P5+0q6BB8vbgh+Dtfd0GH4OdF9nKeWy6DPmL9Tp/1+itzG/TR9LJ+p692fY/TOQTHQYdQHvXsf2PFa8whOHqnMEbpW7fnmENwPqGvVCJQOY8aBP1u9RhWP/5WuNtu4xrFSlsQQr7FhH5glUhWOc6RCHrH7LHMfnxW2HJEzLgFIeQ4gk4wQ9iEnIagM1iETch5CLrANrIecRNxOYKu1OOXYFGOoDsgUjtctoMUgoYUgoYUgoYUgoYUgoYUgoYUgoYUgoYUgoYUgoYUgoYUgoYUgoYUgoYUgoaU6W/w//Prp/Uh4M6X7z+sD2EXExpSCBpSCBpSCBpSeOA5pDChIYWgIYWgIYWgIYWgIYWgIWX6ezmO1NzrkXNPAuuUrTMaExpSCBpSCBpSCBpSzm+Xy8n6IIBWmNCQQtCQQtCQcg4hBPbRUPB2uZyY0JBC0JDyETTbDqzs2i8TGlIIGlJugmbbgRVtu2VCQ8p/QTOlsZL7XpnQkLI7jXmiEmb3aDexO6HZemBme32y5YCUaNBMacwo1uXhhCZqzOSox6QtB1FjBikdsoeGlOSgmdKwlNpf1oQmaljI6S57y0HUGCm3t6o4eTcRvZQOzqofCpnW6KGmq+qrHESNlmp7ahojWxCUajUYm16HZlqjRMtuugXItMaRHgOw+0QlbNzr+Z186BaBuP0atR012/MStz6Ln6n+AW2byhDRml7EAAAAAElFTkSuQmCC">
+<title>Innebandy – observation</title>
+<style>
+  :root{--ink:#1c2b2d;--teal:#0f6e6e;--tealdk:#0a4f4f;--sand:#f4efe6;--paper:#fbf9f4;--rule:#ddd6c8;--muted:#5c6663;--clay:#c8732e;}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;}
+  body{background:var(--sand);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       user-select:none;-webkit-user-select:none;padding-bottom:90px;}
+  button{font-family:inherit;touch-action:manipulation;cursor:pointer;}
+  input,textarea{font-family:inherit;}
+  .top{position:sticky;top:0;z-index:5;background:var(--tealdk);color:#fff;
+       padding:calc(10px + env(safe-area-inset-top)) 12px 10px;box-shadow:0 2px 10px rgba(0,0,0,.12);}
+  .toprow{display:flex;align-items:center;justify-content:space-between;}
+  .eyebrow{font-size:11px;letter-spacing:.09em;font-weight:700;opacity:.85;}
+  .meta{display:flex;gap:14px;align-items:center;font-variant-numeric:tabular-nums;font-size:13px;}
+  .chips{display:flex;gap:7px;margin-top:9px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none;}
+  .chips::-webkit-scrollbar{display:none;}
+  .chip{flex:0 0 auto;border-radius:999px;padding:7px 13px;border:1px solid rgba(255,255,255,.35);
+        background:transparent;color:#fff;font-size:13.5px;font-weight:700;white-space:nowrap;}
+  .chip.on{border:none;background:#fff;color:var(--tealdk);}
+  .chip .c{font-weight:600;opacity:.7;}
+  .chip.add{border:1px solid var(--clay);background:var(--clay);color:#fff;font-weight:800;}
+  .nameinput{margin-top:8px;width:100%;border:none;border-radius:10px;padding:8px 12px;font-size:14.5px;
+             background:rgba(255,255,255,.14);color:#fff;outline:none;}
+  .nameinput::placeholder{color:#cfe0df;}
+  .areas{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 12px 6px;}
+  .area{position:relative;text-align:left;border:1px solid var(--rule);background:var(--paper);border-radius:14px;padding:11px 12px;}
+  .area.on{border:2px solid var(--teal);background:#fff;box-shadow:0 2px 8px rgba(15,110,110,.14);}
+  .area .lab{font-size:14.5px;font-weight:700;color:var(--ink);line-height:1.15;}
+  .area.on .lab{color:var(--tealdk);}
+  .area .sub{display:flex;align-items:center;gap:7px;margin-top:5px;}
+  .area .at{font-variant-numeric:tabular-nums;font-size:12.5px;font-weight:700;color:var(--muted);}
+  .area.on .at{color:var(--teal);}
+  .fokus{font-size:9.5px;font-weight:800;letter-spacing:.05em;color:#fff;background:var(--clay);border-radius:999px;padding:2px 7px;}
+  .panel{padding:6px 12px 0;}
+  .panel h2{margin:6px 2px 2px;font-size:17px;color:var(--tealdk);}
+  .group{margin-top:14px;}
+  .ghead{display:flex;align-items:baseline;gap:8px;margin:0 2px 7px;}
+  .gname{font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--teal);text-transform:uppercase;}
+  .ghint{font-size:11px;color:var(--muted);}
+  .list{display:flex;flex-direction:column;gap:8px;}
+  .card{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--rule);border-radius:14px;
+        padding:12px 12px 12px 16px;min-height:62px;transition:transform .06s ease,border-color .15s ease;}
+  .card:active{transform:scale(.985);}
+  .card.has{border-color:var(--teal);}
+  .card .it{flex:1;font-size:16px;font-weight:600;}
+  .minus{width:38px;height:38px;border-radius:10px;border:1px solid var(--rule);background:var(--paper);
+         color:var(--muted);font-size:22px;line-height:1;opacity:.35;}
+  .minus.has{opacity:1;}
+  .cnt{min-width:46px;text-align:center;font-variant-numeric:tabular-nums;font-size:30px;font-weight:800;color:#c2c8c5;}
+  .cnt.has{color:var(--tealdk);}
+  .cnt.bump{animation:bump .22s ease;}
+  @keyframes bump{0%{transform:scale(1)}35%{transform:scale(1.28)}100%{transform:scale(1)}}
+  @media (prefers-reduced-motion:reduce){.cnt.bump{animation:none}.card:active{transform:none}}
+  .bottom{position:fixed;bottom:0;left:0;right:0;display:flex;gap:10px;
+          padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,249,244,.96);
+          border-top:1px solid var(--rule);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);}
+  .btn{padding:13px 16px;border-radius:12px;font-size:15px;font-weight:700;border:none;}
+  .btn.ghost{flex:0 0 auto;border:1px solid var(--rule);background:#fff;color:var(--muted);font-weight:600;}
+  .btn.ghost.warn{border-color:var(--clay);background:var(--clay);color:#fff;}
+  .btn.primary{flex:1;background:var(--teal);color:#fff;}
+  .overlay{position:fixed;inset:0;z-index:20;background:rgba(28,43,45,.45);display:flex;align-items:flex-end;}
+  .sheet{width:100%;max-height:88vh;overflow-y:auto;background:var(--paper);border-top-left-radius:20px;border-top-right-radius:20px;
+         padding:16px 16px calc(20px + env(safe-area-inset-bottom));}
+  .grab{width:40px;height:4px;border-radius:999px;background:var(--rule);margin:2px auto 12px;}
+  .sheet h2{margin:0 0 12px;font-size:19px;color:var(--tealdk);}
+  .pblock{margin-bottom:16px;}
+  .phead{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--rule);padding-bottom:4px;margin-bottom:6px;}
+  .phead.on{border-bottom-color:var(--teal);}
+  .pname{font-weight:800;color:var(--tealdk);}
+  .pmeta{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums;}
+  .srow{display:flex;justify-content:space-between;font-size:13.5px;padding:2px 0;}
+  .srow .lbl{color:var(--muted);}
+  .srow .v{font-variant-numeric:tabular-nums;font-weight:700;}
+  .tag{font-weight:600;color:var(--teal);}
+  .tag.f{color:var(--clay);}
+  .fallback{width:100%;height:120px;border-radius:10px;border:1px solid var(--rule);padding:10px;font-size:12.5px;margin-bottom:10px;}
+  .hide{display:none;}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="toprow">
+    <div class="eyebrow">INNEBANDY · OBSERVATION</div>
+    <div class="meta"><span id="clock">⏱ 00:00</span><span id="total" style="font-weight:700;">Σ 0</span></div>
+  </div>
+  <div class="chips" id="chips"></div>
+  <input class="nameinput" id="nameinput" placeholder="Namnge aktiv spelare (nummer eller namn)">
+</div>
+<div class="areas" id="areas"></div>
+<div class="panel"><h2 id="areaTitle"></h2><div id="cards"></div><div style="height:8px"></div></div>
+<div class="bottom">
+  <button class="btn ghost" id="resetBtn">Nollställ</button>
+  <button class="btn primary" id="sumBtn">Sammanfattning</button>
+</div>
+<div class="overlay hide" id="overlay">
+  <div class="sheet" id="sheet">
+    <div class="grab"></div>
+    <h2 id="sumTitle">Sammanfattning</h2>
+    <div id="sumBody"></div>
+    <textarea class="fallback hide" id="fallback" readonly></textarea>
+    <div style="display:flex;gap:10px;margin-top:4px;">
+      <button class="btn primary" id="copyBtn">Kopiera alla spelare</button>
+      <button class="btn ghost" id="closeBtn" style="color:var(--ink);">Stäng</button>
+    </div>
+  </div>
+</div>
+<script>
+const AREAS = [
+  {id:"medboll",label:"Med boll",short:"Med boll",groups:[
+    {name:"Passning",items:["Lyckad","Misslyckad","Skott","Bruten"]},
+    {name:"Mottag",items:["Omarkerad","Pressad"]},
+    {name:"Riktning",items:["Framåt","Sidled","Bakåt"]},
+    {name:"Längd",items:["Kort","Medel","Lång"]}
+  ]},
+  {id:"offutan",label:"Utan boll – offensivt",short:"Off. u. boll",focus:true,groups:[
+    {name:"Rörelse",items:["Står still","Flera växlingar"]},
+    {name:"Ytanvändning",items:["Hittar fri yta","Upptagen yta","Kontesterad yta"],hint:"Fri yta = ingen inom 1,5 m"},
+    {name:"Understöd",items:["Nära","I närheten","Långt"],hint:"Nära <1,5 m · i närheten 1,5–4,5 m · långt >4,5 m"}
+  ]},
+  {id:"defutan",label:"Utan boll – defensivt",short:"Def. u. boll",groups:[
+    {name:"Press",items:["Tight","Löst","Distant"],hint:"Tight <1,5 m · löst 1,5–4,5 m · distant >4,5 m"},
+    {name:"Rörelse",items:["Mot boll","Överlast","Svärmning","Markering"]},
+    {name:"Brytning",items:["Lyckad","Försök","Ingen"]}
+  ]},
+  {id:"spellasning",label:"Spelläsning",short:"Spelläsning",groups:[
+    {name:"Offensivt",items:["Scannar","Ropar / signalerar"]},
+    {name:"Defensivt",items:["Scannar","Följer ej spel"]}
+  ]}
+];
+const KEY="obs_session_v2";
+const newId=()=>Math.random().toString(36).slice(2,9);
+const fmt=s=>String(Math.floor(s/60)).padStart(2,"0")+":"+String(Math.floor(s)%60).padStart(2,"0");
+const keyOf=(a,g,i)=>a+"|"+g+"|"+i;
+
+let state={areaId:"offutan",players:[{id:newId(),name:"",counts:{},seconds:0}],activeId:null};
+let resumeAt=Date.now();
+let confirmReset=false, resetTimer=null;
+
+function load(){
+  try{const raw=localStorage.getItem(KEY);if(raw){const s=JSON.parse(raw);
+    if(s.players&&s.players.length){state.players=s.players;
+      state.activeId=s.players.some(p=>p.id===s.activeId)?s.activeId:s.players[0].id;
+      state.areaId=s.areaId||"offutan";}}}catch(e){}
+  if(!state.activeId)state.activeId=state.players[0].id;
+  resumeAt=Date.now();
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+
+const active=()=>state.players.find(p=>p.id===state.activeId)||state.players[0];
+const pTotal=p=>Object.values(p.counts).reduce((s,v)=>s+v,0);
+const liveSeconds=()=>active().seconds+(Date.now()-resumeAt)/1000;
+const areaTotal=id=>AREAS.find(a=>a.id===id).groups.reduce((s,g)=>s+g.items.reduce((ss,it)=>ss+(active().counts[keyOf(id,g.name,it)]||0),0),0);
+const pLabel=(p,i)=>p.name||("Spelare "+(i+1));
+function commitTime(){const p=active();if(p)p.seconds+=(Date.now()-resumeAt)/1000;}
+
+function renderChips(){
+  const el=document.getElementById("chips");el.innerHTML="";
+  state.players.forEach((p,i)=>{
+    const b=document.createElement("button");
+    b.className="chip"+(p.id===state.activeId?" on":"");
+    b.innerHTML=pLabel(p,i)+' <span class="c">· '+pTotal(p)+'</span>';
+    b.onclick=()=>switchTo(p.id);el.appendChild(b);
+  });
+  const add=document.createElement("button");
+  add.className="chip add";add.textContent="+ Byt spelare";add.onclick=addPlayer;
+  el.appendChild(add);
+}
+function renderAreas(){
+  const el=document.getElementById("areas");el.innerHTML="";
+  AREAS.forEach(a=>{
+    const b=document.createElement("button");
+    b.className="area"+(a.id===state.areaId?" on":"");
+    b.innerHTML='<span class="lab">'+a.short+'</span><div class="sub"><span class="at">'+areaTotal(a.id)+'</span>'+(a.focus?'<span class="fokus">FOKUS</span>':'')+'</div>';
+    b.onclick=()=>{state.areaId=a.id;save();renderAreas();renderCards();};
+    el.appendChild(b);
+  });
+}
+function safeId(k){return "c_"+k.replace(/[^a-zA-Z0-9]/g,"_");}
+function renderCards(){
+  const a=AREAS.find(x=>x.id===state.areaId);
+  document.getElementById("areaTitle").textContent=a.label;
+  const wrap=document.getElementById("cards");wrap.innerHTML="";
+  a.groups.forEach(g=>{
+    const gd=document.createElement("div");gd.className="group";
+    let h='<div class="ghead"><span class="gname">'+g.name+'</span>'+(g.hint?'<span class="ghint">'+g.hint+'</span>':'')+'</div><div class="list">';
+    g.items.forEach(it=>{
+      const k=keyOf(a.id,g.name,it);const v=active().counts[k]||0;const id=safeId(k);
+      h+='<div class="card'+(v>0?' has':'')+'" data-k="'+k+'" id="card_'+id+'">'
+       +'<span class="it">'+it+'</span>'
+       +'<button class="minus'+(v>0?' has':'')+'" data-k="'+k+'" id="m_'+id+'">−</button>'
+       +'<span class="cnt'+(v>0?' has':'')+'" id="'+id+'">'+v+'</span></div>';
+    });
+    h+='</div>';gd.innerHTML=h;wrap.appendChild(gd);
+  });
+  // handlers
+  wrap.querySelectorAll(".card").forEach(c=>{
+    c.addEventListener("click",e=>{if(e.target.classList.contains("minus"))return;bump(c.dataset.k,1);});
+  });
+  wrap.querySelectorAll(".minus").forEach(m=>{
+    m.addEventListener("click",e=>{e.stopPropagation();bump(m.dataset.k,-1);});
+  });
+}
+function updateCard(k){
+  const id=safeId(k);const v=active().counts[k]||0;
+  const cnt=document.getElementById(id);const card=document.getElementById("card_"+id);const m=document.getElementById("m_"+id);
+  if(!cnt)return;
+  cnt.textContent=v;
+  cnt.classList.toggle("has",v>0);card.classList.toggle("has",v>0);m.classList.toggle("has",v>0);
+  if(v>0){cnt.classList.remove("bump");void cnt.offsetWidth;cnt.classList.add("bump");}
+}
+function updateHeader(){
+  document.getElementById("total").textContent="Σ "+pTotal(active());
+  // area badges
+  document.querySelectorAll("#areas .area").forEach((el,idx)=>{
+    el.querySelector(".at").textContent=areaTotal(AREAS[idx].id);
+  });
+  // active chip count
+  renderChips();
+}
+function bump(k,d){
+  const p=active();const v=Math.max(0,(p.counts[k]||0)+d);p.counts[k]=v;
+  save();updateCard(k);updateHeader();
+}
+function switchTo(id){if(id===state.activeId)return;commitTime();resumeAt=Date.now();state.activeId=id;save();
+  document.getElementById("nameinput").value=active().name||"";renderChips();renderAreas();renderCards();}
+function addPlayer(){commitTime();const np={id:newId(),name:"",counts:{},seconds:0};resumeAt=Date.now();
+  state.players.push(np);state.activeId=np.id;save();
+  document.getElementById("nameinput").value="";renderChips();renderAreas();renderCards();}
+function doReset(){const fresh={id:newId(),name:"",counts:{},seconds:0};resumeAt=Date.now();
+  state.players=[fresh];state.activeId=fresh.id;save();confirmReset=false;
+  document.getElementById("nameinput").value="";renderAll();}
+function renderAll(){renderChips();renderAreas();renderCards();updateHeader();
+  document.getElementById("nameinput").value=active().name||"";}
+
+document.getElementById("nameinput").addEventListener("input",e=>{active().name=e.target.value;save();renderChips();});
+
+const resetBtn=document.getElementById("resetBtn");
+resetBtn.addEventListener("click",()=>{
+  if(confirmReset){doReset();resetBtn.textContent="Nollställ";resetBtn.classList.remove("warn");}
+  else{confirmReset=true;resetBtn.textContent="Bekräfta";resetBtn.classList.add("warn");
+    clearTimeout(resetTimer);resetTimer=setTimeout(()=>{confirmReset=false;resetBtn.textContent="Nollställ";resetBtn.classList.remove("warn");},3000);}
+});
+
+function summaryText(){
+  const lines=["Innebandy – observation"];
+  state.players.forEach((p,i)=>{
+    const secs=p.id===state.activeId?liveSeconds():p.seconds;
+    lines.push("");lines.push(pLabel(p,i)+" · "+fmt(secs)+" · "+pTotal(p)+" noteringar");
+    AREAS.forEach(a=>a.groups.forEach(g=>g.items.forEach(it=>{
+      const v=p.counts[keyOf(a.id,g.name,it)]||0;if(v>0)lines.push("  "+a.short+" · "+g.name+" – "+it+": "+v);
+    })));
+  });
+  return lines.join("\n");
+}
+function renderSummary(){
+  document.getElementById("sumTitle").innerHTML='Sammanfattning <span style="font-size:13px;color:var(--muted);font-weight:500;">· '+state.players.length+' spelare</span>';
+  const body=document.getElementById("sumBody");body.innerHTML="";
+  state.players.forEach((p,i)=>{
+    const tot=pTotal(p);const secs=p.id===state.activeId?liveSeconds():p.seconds;
+    let h='<div class="pblock"><div class="phead'+(p.id===state.activeId?' on':'')+'"><span class="pname">'+pLabel(p,i)+'</span><span class="pmeta">⏱ '+fmt(secs)+' · Σ '+tot+'</span></div>';
+    if(tot===0){h+='<div style="color:var(--muted);font-size:13px;padding:2px 0;">Inga noteringar.</div>';}
+    else{AREAS.forEach(a=>a.groups.forEach(g=>g.items.forEach(it=>{
+      const v=p.counts[keyOf(a.id,g.name,it)]||0;if(v===0)return;
+      h+='<div class="srow"><span class="lbl"><span class="tag'+(a.focus?' f':'')+'">'+a.short+'</span> · '+g.name+' – '+it+'</span><span class="v">'+v+'</span></div>';
+    })));}
+    h+='</div>';body.innerHTML+=h;
+  });
+}
+document.getElementById("sumBtn").addEventListener("click",()=>{renderSummary();document.getElementById("overlay").classList.remove("hide");});
+document.getElementById("closeBtn").addEventListener("click",()=>document.getElementById("overlay").classList.add("hide"));
+document.getElementById("overlay").addEventListener("click",e=>{if(e.target.id==="overlay")document.getElementById("overlay").classList.add("hide");});
+document.getElementById("copyBtn").addEventListener("click",async()=>{
+  const text=summaryText();const btn=document.getElementById("copyBtn");
+  try{await navigator.clipboard.writeText(text);btn.textContent="Kopierat ✓";setTimeout(()=>btn.textContent="Kopiera alla spelare",1600);}
+  catch(e){const fb=document.getElementById("fallback");fb.value=text;fb.classList.remove("hide");fb.focus();fb.select();}
+});
+
+setInterval(()=>{document.getElementById("clock").textContent="⏱ "+fmt(liveSeconds());},1000);
+
+load();renderAll();
+</script>
+</body>
+</html>
